@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+   
+.about_section{
+    display: flex;
+    width:950px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    background-color: pink;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+.about_text{
+    width: 50%;
+}
+.about_text h2{
+    margin-bottom: 15px;
+    font-family: dance;
+}
+@font-face {
+    font-family:dance ;
+    src: url(DancingScript-VariableFont_wght.ttf);
+}
+.about_text p{
+    line-height: 1.5;
+    font-family: dance;
+}
+.about_img{
+   width: 50%;
+   background-color:pink;
+}
+.about_img img{
+    width: 100%;
+    border-radius: 20px;
+}
+   
